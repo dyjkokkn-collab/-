@@ -1,0 +1,127 @@
+/* إعدادات عامة */
+body, html {
+  margin:0; padding:0;
+  font-family: 'Cairo', sans-serif;
+  background-color: #f7f1e3;
+  color: #3e2c1c;
+  direction: rtl;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.hidden { display: none; }
+
+/* صفحة الاسم */
+.name-bg {
+  background: linear-gradient(120deg, #e3d6c9, #f7f1e3);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.name-bg input {
+  padding: 10px;
+  font-size: 18px;
+  margin: 15px 0;
+  border-radius: 10px;
+  border: 1px solid #d1bfa7;
+  width: 60%;
+}
+
+.btn {
+  padding: 12px 25px;
+  border:none;
+  border-radius: 25px;
+  background: #a67c52;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover { background: #8e623f; }
+
+/* التعليمات */
+.card {
+  background-color: #f9e3dc;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  max-width: 600px;
+}
+
+.card ul { padding-left: 20px; }
+
+/* جدول الحفظ */
+.table-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.table-cell {
+  background: linear-gradient(145deg, #d9c4b3, #f0e0d8);
+  padding: 20px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.table-cell:hover { transform: translateY(-5px); }
+
+textarea { width: 90%; padding: 5px; margin-top:10px; border-radius:5px; }
+
+/* popup */
+.popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #fff6f0;
+  padding: 15px 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  z-index: 100;
+  max-width: 300px;
+}
+
+.butterflies {
+  position:absolute;
+  top:0; left:0; right:0; bottom:0;
+  pointer-events:none;
+}
+
+/* إتمام الحفظ */
+.finalize { background: #d97b5c; margin-top: 20px; }
+.finalize:hover { background: #c35c3c; }
+
+/* صفحة التهاني */
+.congratsScreen {
+  background: linear-gradient(120deg, #ffe3d3, #f7f1e3);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+}
+
+.confetti {
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  pointer-events: none;
+}
+
+/* responsive */
+@media(max-width: 768px){
+  .table-container { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+}

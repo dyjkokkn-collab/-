@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحفيظ سورة البقرة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- صفحة إدخال الاسم -->
+<div id="nameScreen" class="screen">
+  <div class="name-bg">
+    <h1>أهلاً بك في برنامج حفظ سورة البقرة</h1>
+    <p>أدعو لـ ولاء بمعدل 95 في شامل</p>
+    <input type="text" id="userName" placeholder="أدخل اسمك">
+    <button id="startBtn" class="btn">التالي</button>
+  </div>
+</div>
+
+<!-- صفحة التعليمات -->
+<div id="instructions" class="screen hidden">
+  <h2>تعليمات مهمة لإكمال المشوار</h2>
+  <div class="card">
+    <ul>
+      <li>التوكل على الله وإخلاص النية</li>
+      <li>قراءة الآية المراد حفظها بتدبر وفهم ۲۰ مرة، مع النظر لبداية الآية القادمة</li>
+      <li>قراءة الآية 10 مرات غيباً وستكون قد حفظت الآية، وتنتقل للتي بعدها بنفس الطريقة</li>
+      <li>هذه الطريقة تستغرق ساعة واحدة يومياً لحفظ صفحة واحدة</li>
+      <li>خلال ٥٤ يوماً نكون قد أنهينا حفظها بأجود ما يكون</li>
+      <li>الطريقة مجربة ونافعة بحول الله لمن كانت عنده العزيمة القوية والهمة العالية</li>
+    </ul>
+  </div>
+  <button id="nextToTable" class="btn">التالي</button>
+</div>
+
+<!-- صفحة جدول الحفظ -->
+<div id="mainScreen" class="screen hidden">
+  <h2 id="welcomeMsg"></h2>
+  <p id="tableTitle">أدعو لـ ولاء بمعدل 95 في شامل</p>
+  <div id="tableContainer" class="table-container"></div>
+  <button id="finalizeBtn" class="btn finalize">إتمام الحفظ</button>
+</div>
+
+<!-- صفحة إتمام الحفظ -->
+<div id="congratsScreen" class="screen hidden">
+  <h2>🎉 تهانينا يا <span id="finalUserName"></span>! 🎉</h2>
+  <p id="finalMessage"></p>
+  <div class="confetti"></div>
+</div>
+
+<!-- صندوق الرسائل المنبثقة -->
+<div id="popup" class="popup hidden">
+  <div class="butterflies"></div>
+  <p id="popupMessage"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
